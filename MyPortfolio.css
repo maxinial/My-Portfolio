@@ -1,0 +1,302 @@
+
+
+/* General website styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b1120;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #111c32;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Home section */
+
+#home {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+#home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+#home h3 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#home p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* Button */
+
+button {
+    background-color: #0284c7;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0369a1;
+    transform: scale(1.05);
+}
+
+/* About section */
+
+#about {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #111c32;
+}
+
+#about h2,
+#skills h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+#about h3 {
+    margin-bottom: 15px;
+}
+
+#about p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Skills section */
+    #skills{
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #0b1120;
+}
+
+#skill p {
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+}
+
+/* Make image smaller */
+
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* Skills pictures */
+
+#skills {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#skills h3 {
+    margin: 15px 0;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.image-container img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Projects Section */
+
+#projects {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #111c32;
+}
+
+#projects h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #0b1120;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin: 15px 0;
+}
+
+.project-card p {
+    line-height: 1.6;
+}
+
+/* Visit Website Button */
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.project-card button {
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card button:hover {
+    background-color: #38bdf8;
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+
+#contact {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #111c32;
+}
+
+#contact h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#contact p {
+    margin-bottom: 25px;
+}
+
+#contact form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 13px;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    background-color: #0b1120;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    background-color: #0284c7;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
